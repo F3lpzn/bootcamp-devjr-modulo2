@@ -4,21 +4,110 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BootCamp DevJr - Sistema de Assinaturas</title>
+
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #F5F5F5;
+        }
+        h1 {
+            color: #006666;
+            font-size: 32px;
+        }
+        h2 {
+            color: #008787;
+            font-size: 24px;
+        }
+        p {
+            color: #181818;
+        }
+        .container {
+            gap: 20px;
+            background-color: #E9E9E9;
+            margin: auto;
+            width: 600px;
+        }
+        .containeresq {
+            flex: 1;
+            background-color: #006868;
+            padding: 10px;
+        }
+        .containerdir {
+            flex: 1;
+            background-color: #008786;
+            padding: 10px;
+            margin: 0px;
+        }
+        .header {
+            flex: 1;
+            padding: 16px;
+        }
+        .flexcontainer {
+            display: fle;
+            gap: 0px;
+            padding: 0px;
+            color: #F5F5F5;
+            justify-content: space-around;
+        }
+        button {
+            background-color: #CCCCCC;
+            color: #3D898D;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .prin {
+            font-size: 20px;
+            color: #F5F5F5;
+        }
+        .mes {
+            font-style: italic;
+            font-size: 14px;
+            color: #F5F5F5;
+        }
+        .cancele {
+            font-size: 16px;
+            color: #F5F5F5;
+        }
+        h4 {
+            font-size: 28px;
+        }
+        .acesso {
+            font-size: 16px;
+            color: #F5F5F5;
+        }   
+    </style>
+
+
 </head>
 <body>
-    <div>
-        <div>
-            Primeira Linha
+    <div class="container">
+        <div class="header">
             <h1>Entre para a nossa comunidade</h1>
             <h2>Faça a sua assinatura agora e ganhe 30% de desconto</h2>
             <p>Faça parte da nossa comunidade de desenvolvedores <br>Tenha suporte da nossa comunidade de desenvolvedores e cresça mais rápido em sua carreira</p>
         </div>
-        <div>
-            <div>
-                Coluna 1
-            </div>
-            <div>
-                Coluna 2
+        <div class="flexcontainer">
+            <div class="containeresq">
+                <p class="prin">Assinatura mensal:</p>
+                <h4>R$ 99,99</h4>
+                <p class="mes">por mês</p>
+                <p class="cancele">Cancele a qualquer momento.</p>
+                <button>Assine agora</button>
+            <div class="containerdir">
+                <p class="acesso">Você terá acesso:</p>
+                <ul>
+                    <li>Projetos exclusivos</li>
+                    <li>Tutorias</li>
+                    <li>Lives semanaiss</li>
+                    <li>Material didático especializado</li>
+                    <li>Fórum</li>
+                    <li>Ofertas de empregos</li>
             </div>
         </div>
     </div>
